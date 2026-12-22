@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /b0-header.html
+Disallow: /b2-story.html
+Disallow: /b3-newslink.html
+Disallow: /b4-nsimage.html
+Disallow: /b5-readstory.html
+Disallow: /b6-contact.html
+Disallow: /b7-footer.html
+
+Sitemap: https://issho-asia.github.io/sitemap.xml
